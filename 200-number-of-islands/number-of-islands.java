@@ -16,11 +16,12 @@ class Solution {
             {
                 if(grid[i][j] == '1')
                 {
-                    count++;
+                    count++;dfs(grid,i,j);
                 }
-                dfs(grid,i,j);
+                
             }
         }
+        // System.out.prinln(Arrays.String(grid));
         return count;
     }
 }
