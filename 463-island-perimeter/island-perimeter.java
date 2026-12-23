@@ -6,6 +6,7 @@ class Solution {
             for (int j = 0; j < n; j++) {
                 if (grid[i][j] == 1) {
                     int block = 4;
+                    if(grid[i][j]==0) continue;
                     if (i - 1 >= 0) {
                         if (grid[i - 1][j] == 1)
                             block--;
