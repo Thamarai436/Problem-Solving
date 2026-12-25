@@ -22,8 +22,7 @@ class Solution {
     public String recursive(int n)
     {
         if(n==1) return "1";
-        String word;
-        return word = new String(freq(recursive(n-1))); 
+        return freq(recursive(n-1)); 
     }
     public String countAndSay(int n) {
         return recursive(n);
