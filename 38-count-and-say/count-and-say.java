@@ -17,7 +17,7 @@ class Solution {
                 curr = ch;
             }
         }
-        return ret+= String.valueOf(count) + String.valueOf(curr);
+        return ret += String.valueOf(count) + String.valueOf(curr);
     }
     public String recursive(int n)
     {
