@@ -10,7 +10,6 @@ public class Solution extends VersionControl {
                 limit = mid;
                 end = mid - 1;
             }
-            else if(mid >= n) end = mid - 1;
             else start = mid + 1;
         }
         return limit;
