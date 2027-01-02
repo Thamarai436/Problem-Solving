@@ -12,7 +12,7 @@ class Solution {
             if(f[i] > 0) num.add(i);
         }
         Collections.sort(num , Collections.reverseOrder());
-        System.out.print(num);
+        // System.out.print(num);
         return num.size() > 1 ? num.get(1) : -1;
     }
 }
